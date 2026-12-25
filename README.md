@@ -23,7 +23,7 @@ An independent quantitative financial risk research framework investigating the 
 [Explore AXIOM](https://github.com/sumaiya-sintheaya/axiom-risk-auditor)
 
 ### 🪼 PRAXIS Financial Engine
-
+![PRAXIS Financial Engine](PRAXIS_Banner.jpg)
 *Reclaiming the financial agency we deserved.*
 
 A computational financial planning engine designed to make personal financial knowledge and decision-making more accessible to Canadians.
